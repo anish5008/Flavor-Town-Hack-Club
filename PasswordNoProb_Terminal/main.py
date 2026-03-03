@@ -1,4 +1,4 @@
-import random
+import secrets
 import string
 import json
 import os
@@ -53,7 +53,7 @@ def password_generator():
         characters += string.punctuation
 
     for i in range(length):
-        password += random.choice(characters)
+        password += secrets.choice(characters)
 
     print("---------You Password if ready---------")
     print(f"----------" + password + "------------")
