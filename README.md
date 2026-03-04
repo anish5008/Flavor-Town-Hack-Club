@@ -14,6 +14,10 @@ A secure password manager and generator built with Python.
 - **Search Logic:** Quickly retrieve saved passwords by searching for the account name.
 
 ### How to Run
-1. Ensure you have Python installed.
-2. Navigate to the `PasswordNoProb_Terminal` folder.
-3. Run `python main.py`.
+1. Go to the **Releases** section of this repository.
+2. Download the `main` executable file.
+3. **Note:** This binary is currently built for **macOS only**.
+4. Open your Terminal, navigate to your Downloads folder, and run:
+   ```bash
+   chmod +x main
+   ./main
